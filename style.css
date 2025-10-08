@@ -1,0 +1,116 @@
+/* Reset + font */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Bakgrunn og sentrering */
+body {
+  background-color: #0f1116;
+  color: #f0f0f0;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  padding: 40px;
+}
+
+/* Hovedcontainer */
+.container {
+  width: 100%;
+  max-width: 800px;
+  text-align: center;
+}
+
+/* Søkefelt og knapp */
+#sok {
+  width: 70%;
+  padding: 12px;
+  border: 2px solid #ffcc00;
+  border-radius: 8px;
+  background-color: #1a1c22;
+  color: #fff;
+  outline: none;
+  transition: 0.3s;
+  font-size: 1rem;
+}
+
+#sok:focus {
+  border-color: #ff9900;
+  box-shadow: 0 0 10px #ff990055;
+}
+
+#btn {
+  background-color: #ffcc00;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  margin-left: 10px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#btn:hover {
+  background-color: #ff9900;
+  transform: scale(1.05);
+}
+
+/* Resultatområde */
+.append {
+  margin-top: 40px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+/* Karakterkort */
+.append div {
+  background-color: #1b1d24;
+  border: 1px solid #333;
+  border-radius: 12px;
+  padding: 20px;
+  width: 250px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  transition: 0.3s;
+}
+
+.append div:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(255, 204, 0, 0.2);
+}
+
+/* Tekst i kortene */
+.append div p {
+  margin: 8px 0;
+  font-size: 0.95rem;
+}
+
+/* Bilde */
+.append div img {
+  width: 100%;
+  border-radius: 10px;
+  margin-top: 10px;
+  object-fit: cover;
+}
+
+/* Responsiv */
+@media (max-width: 600px) {
+  #sok {
+    width: 100%;
+    margin-bottom: 10px;
+  }
+
+  #btn {
+    width: 100%;
+    margin-left: 0;
+  }
+
+  .append div {
+    width: 100%;
+  }
+}
